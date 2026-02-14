@@ -30,13 +30,3 @@ java ExportData
 
 ---
 
-## Subir a GitHub
-
-1. Crea un **repositorio nuevo** en GitHub (sin README, sin .gitignore).
-2. En esta carpeta ejecuta (sustituye `TU_USUARIO` y `ExportDataCSV` si cambias el nombre del repo):
-
-```bash
-git remote add origin https://github.com/TU_USUARIO/ExportDataCSV.git
-git branch -M main
-git push -u origin main
-```
